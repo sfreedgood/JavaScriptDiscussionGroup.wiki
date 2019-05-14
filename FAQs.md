@@ -1,0 +1,2 @@
+### How do I add collaborators to a project?
+#### Under the "Settings" tab, in the left navbar, there is a "collaborators" option. Clicking there will enable you to invite people using their GitHub username OR affiliated email address.
