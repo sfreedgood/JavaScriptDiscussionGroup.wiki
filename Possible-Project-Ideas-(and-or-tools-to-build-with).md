@@ -4,3 +4,5 @@ a.  Learn about Babylon.js.  Visual reality (and Augmented reality) are going to
 
 b. Learn about TensorFlow.js  This is a Google (free) product used in various artificial intelligence projects.  The library is here: https://www.tensorflow.org/js  and article that describes a project is here:
 https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5  
+
+Sam: My vote would be for TensorFlow, I've seen it on a number of lists about top open-source projects on GitHub (right up there with VScode, React-Native and Angular)
